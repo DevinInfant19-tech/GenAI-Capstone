@@ -1,0 +1,22 @@
+
+flowchart TD
+    A[User] --> B[Gradio Chat Interface]
+    B --> C[Smart AI Agent]
+    C --> D[Gemini API]
+    C --> E[AI Tools]
+    C --> F[PDF RAG System]
+    C --> G[SQLite Memory]
+
+    E --> E1[Calculator]
+    E --> E2[Greeting]
+    E --> E3[Date and Time]
+    E --> E4[Word Counter]
+
+    F --> F1[PDF Extraction]
+    F1 --> F2[Text Chunking]
+    F2 --> F3[Sentence Transformers]
+    F3 --> F4[FAISS Search]
+    F4 --> D
+
+    D --> H[Final AI Response]
+    H --> B
